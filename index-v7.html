@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuidar+ | Campanhas Educativas, Prevenção e Conscientização</title>
+    <meta name="description" content="Plataforma dedicada a campanhas educativas, prevenção em saúde, conscientização comunitária e divulgação de serviços essenciais.">
+    
+    <!-- Google Fonts: Fraunces (Serif editorial), Caveat (Handwritten accent) e Plus Jakarta Sans (UI limpa) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons (Ícones modernos e limpos) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Correções: Ordem exata dos itens de navegação rápida e estabilidade de carregamento -->
+    <style>
+        html {
+            visibility: visible;
+            opacity: 1;
+        }
+        
+        .gs-reveal, .hero-content, .hero-collage {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .service-tab {
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+        .service-tab .tab-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            pointer-events: none;
+        }
+        .service-tab .tab-content {
+            pointer-events: none;
+        }
+        .service-tab .tab-content a {
+            pointer-events: auto;
+            position: relative;
+            z-index: 2;
+        }
+        .service-tab .tab-toggle {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR FIXA (Sticky / Fixed com Glassmorphism) -->
+
+<header class="navbar">
+  <div class="container navbar-container">
+    
+    <!-- 1. Logo do SafeCare (Lado Esquerdo) -->
+     
+    <a href="index.html" class="brand" aria-label="SafeCare - Página Inicial">
+      <span class="brand-badge" aria-hidden="true">
+        <svg
+            class="brand-logo"
+            viewBox="0 0 48 48"
+            xmlns="http://www.w3.org/2000/svg"
+        >
+            <defs>
+                <linearGradient
+                    id="safecare-gradient"
+                    x1="0"
+                    y1="0"
+                    x2="1"
+                    y2="1"
+                >
+                    <stop offset="0%" stop-color="#1268D3" />
+                    <stop offset="100%" stop-color="#12B8A6" />
+                </linearGradient>
+            </defs>
+            <rect
+                width="48"
+                height="48"
+                rx="13"
+                fill="url(#safecare-gradient)"
+            />
+
+            <path
+                d="M24 14V34M14 24H34"
+                stroke="#F4F8FC"
+                stroke-width="6"
+                stroke-linecap="round"
+            />
+
+            <circle
+                cx="35"
+                cy="13"
+                r="3.5"
+                fill="#F4F8FC"
+            />
+        </svg></span>
+      <span class="brand-name"><span class="brand-safe">Safe</span><span class="brand-care">Care</span></span>
+    </a>
+
+    <button class="mobile-menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+
+    <!-- 2. Textos e Links de Navegação (Ordem exata solicitada: 1. Campanhas Ativas, 2. Nosso Impacto, 3. Serviços Públicos, 4. Prevenção & Guias) -->
+    <nav class="nav-links" id="nav-links" aria-label="Navegação Principal">
+      <a href="#campanhas">Campanhas Ativas</a>
+      <a href="#impacto">Nosso Impacto</a>
+      <a href="#servicos">Serviços Públicos</a>
+      <a href="#prevencao">Prevenção & Guias</a>
+    </nav>
+
+    <!-- 3. Botões de Ação (Lado Direito) -->
+    <div class="nav-actions">
+      <a href="#buscar" class="btn-search">Buscar Apoio</a>
+      <a href="#agendar" class="btn-action">Agendar Ação</a>
+    </div>
+
+  </div>
+</header>
+
+<main>
+        <!-- HERO SECTION (Inspirado no layout orgânico e acolhedor da referência) -->
+        <section class="hero-section">
+            <div class="container hero-grid">
+                <div class="hero-content gs-reveal">
+                    <span class="eyebrow-tag">Iniciativa Nacional de Saúde & Cidadania</span>
+                    <h1 class="hero-title">
+                        Conscientização e prevenção, <span class="handwritten-highlight">reimaginadas</span> para todos.
+                    </h1>
+                    <p class="hero-subtitle">
+                        Conectamos comunidades a campanhas educativas, materiais de prevenção baseados em evidências e serviços gratuitos de acolhimento e saúde perto de você.
+                    </p>
+                    <div class="hero-cta-group">
+                        <a href="#servicos" class="btn btn-primary btn-lg">
+                            Conhecer Serviços
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+                        <a href="#campanhas" class="btn btn-ghost btn-lg">
+                            Explorar Campanhas
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Colagem Fotográfica Orgânica com Badges Flutuantes (Fiel à estética da imagem) -->
+                <div class="hero-collage gs-collage">
+                    <!-- Card Fotográfico 1 (Topo Direita) -->
+                    <div class="collage-card card-top-right bg-lavender">
+                        <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=600&q=80" alt="Profissional de saúde sorrindo em campanha comunitária" loading="eager">
+                        <span class="floating-badge badge-dark-top">
+                            <i data-lucide="shield-check"></i> Prevenção ativa!
+                        </span>
+                        <span class="floating-icon icon-coral">
+                            <i data-lucide="message-circle-heart"></i>
+                        </span>
+                    </div>
+
+                    <!-- Card Fotográfico 2 (Base Esquerda) -->
+                    <div class="collage-card card-bottom-left bg-peach">
+                        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=600&q=80" alt="Jovens participando de roda de conversa educativa" loading="eager">
+                        <span class="floating-icon icon-lime">
+                            <i data-lucide="thumbs-up"></i>
+                        </span>
+                    </div>
+
+                    <!-- Card Fotográfico 3 (Base Direita) -->
+                    <div class="collage-card card-bottom-right bg-lemon">
+                        <img src="https://images.unsplash.com/photo-1531545514256-b1400bc00f31?auto=format&fit=crop&w=600&q=80" alt="Equipe organizando materiais educativos" loading="eager">
+                        <span class="floating-icon icon-blue">
+                            <i data-lucide="sparkles"></i>
+                        </span>
+                    </div>
+
+                    <!-- Setas Desenhadas à Mão (SVG inline fiel à referência) -->
+                    <svg class="doodle-arrows" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <path d="M25 35 C 55 15, 85 35, 75 65 C 68 85, 35 75, 45 50" stroke="#1E1E1E" stroke-width="2.5" stroke-linecap="round"/>
+                        <path d="M40 53 L 45 48 L 51 53" stroke="#1E1E1E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M85 85 C 60 95, 35 90, 20 75" stroke="#1E1E1E" stroke-width="2.5" stroke-linecap="round"/>
+                        <path d="M20 82 L 19 74 L 27 75" stroke="#1E1E1E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Barra Flutuante de Parceiros Institucionais -->
+            <div class="container">
+                <div class="partners-bar gs-reveal">
+                    <p class="partners-label handwritten-note">Apoiado e validado por redes de atenção e ensino:</p>
+                    <div class="partners-logos">
+                        <div class="partner-item"><i data-lucide="building-2"></i> Rede SUS Integrada</div>
+                        <div class="partner-item"><i data-lucide="graduation-cap"></i> Escolas Promotoras</div>
+                        <div class="partner-item"><i data-lucide="heart-pulse"></i> Instituto Vida Plena</div>
+                        <div class="partner-item"><i data-lucide="globe-2"></i> Aliança Comunitária</div>
+                        <div class="partner-item"><i data-lucide="book-open-check"></i> Observatório Saúde</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Corte Diagonal Suave -->
+            <div class="diagonal-divider-cream-to-white"></div>
+        </section>
+
+        <!-- SEÇÃO 2: PILARES DE ATUAÇÃO (Fundo Branco + Bloco Verde Lima Assimétrico) -->
+        <section class="pillars-section" id="campanhas">
+            <div class="container pillars-grid">
+                <div class="pillars-info gs-reveal">
+                    <span class="handwritten-note">Nossa abordagem educativa</span>
+                    <h2 class="section-title">
+                        Apoiamos cada cidadão, em todas as fases da prevenção.
+                    </h2>
+
+                    <!-- Lista Interativa de Pilares (Inspirada no card destacado da referência) -->
+                    <div class="accordion-list">
+                        <div class="pillar-card active" data-pillar="0">
+                            <div class="pillar-header">
+                                <span class="pillar-icon-box"><i data-lucide="megaphone"></i></span>
+                                <h3>CAMPANHAS EDUCATIVAS E SAZONAIS</h3>
+                            </div>
+                            <p class="pillar-body">
+                                Mobilizações temáticas durante todo o ano (Setembro Amarelo, Outubro Rosa, Novembro Azul e Vacinação) com linguagem acessível e sem tabus.
+                            </p>
+                            <ul class="pillar-bullets">
+                                <li>Cartilhas digitais gratuitas e materiais para escolas e empresas.</li>
+                                <li>Palestras comunitárias com especialistas multidisciplinares.</li>
+                            </ul>
+                        </div>
+
+                        <div class="pillar-item-simple gs-stagger-item">
+                            <span class="pillar-icon-box"><i data-lucide="shield-alert"></i></span>
+                            <span>Prevenção primária e diagnóstico precoce</span>
+                        </div>
+                        <div class="pillar-item-simple gs-stagger-item">
+                            <span class="pillar-icon-box"><i data-lucide="map-pin"></i></span>
+                            <span>Mapeamento de serviços públicos e gratuitos</span>
+                        </div>
+                        <div class="pillar-item-simple gs-stagger-item">
+                            <span class="pillar-icon-box"><i data-lucide="users"></i></span>
+                            <span>Grupos de escuta ativa e acolhimento familiar</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Visual Assimétrico Verde Lima com Mockup de Teleorientação -->
+                <div class="pillars-visual gs-reveal-right">
+                    <div class="lime-organic-shape">
+                        <div class="device-mockup">
+                            <div class="device-header">
+                                <span class="brand-mini"><i data-lucide="heart-handshake"></i> cuidar+</span>
+                                <span class="live-pill">● Canal Educativo Ao Vivo</span>
+                            </div>
+                            <div class="device-screen">
+                                <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80" alt="Profissional realizando orientação preventiva online" loading="lazy">
+                                <div class="screen-caption">
+                                    <strong>Dra. Camila Mendes</strong>
+                                    <span>Orientação Preventiva & Triagem Comunitária</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MÉTRICAS DE IMPACTO (Tipografia Editorial + Setas Manuscritas) -->
+            <div class="container metrics-wrapper" id="impacto">
+                <div class="metrics-row">
+                    <div class="metric-block gs-metric">
+                        <span class="metric-small">mais de</span>
+                        <div class="metric-value">
+                            <span class="counter" data-target="120">0</span> <span class="handwritten-metric">campanhas</span>
+                        </div>
+                    </div>
+
+                    <svg class="metric-arrow" viewBox="0 0 60 30" fill="none" aria-hidden="true">
+                        <path d="M5 18 C 20 5, 40 5, 52 20" stroke="#1E1E1E" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M46 21 L 53 21 L 52 14" stroke="#1E1E1E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+
+                    <div class="metric-block gs-metric">
+                        <span class="metric-small">atendimento</span>
+                        <div class="metric-value">
+                            <span>100%</span> <span class="handwritten-metric">gratuito</span>
+                        </div>
+                    </div>
+
+                    <svg class="metric-arrow" viewBox="0 0 60 30" fill="none" aria-hidden="true">
+                        <path d="M5 18 C 20 5, 40 5, 52 20" stroke="#1E1E1E" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M46 21 L 53 21 L 52 14" stroke="#1E1E1E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+
+                    <div class="metric-block gs-metric">
+                        <span class="metric-small">mais de</span>
+                        <div class="metric-value">
+                            <span class="counter" data-target="45">0</span><span class="handwritten-metric">mil vidas</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 3: DEPOIMENTO / HISTÓRIA REAL (Fiel ao bloco central da imagem) -->
+        <section class="testimonial-section">
+            <div class="container testimonial-grid">
+                <div class="testimonial-photo-wrapper gs-reveal">
+                    <div class="speech-bubble-frame">
+                        <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=700&q=80" alt="Estudante acessando guia de prevenção no notebook" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="testimonial-content gs-reveal">
+                    <span class="handwritten-note">Histórias de quem participou</span>
+                    <blockquote class="testimonial-quote">
+                        “Participar da oficina de prevenção na minha escola mudou completamente como eu enxergo o autocuidado. Descobri serviços gratuitos no meu bairro que eu nem sabia que existiam. Acolhimento real, sem julgamentos.”
+                    </blockquote>
+                    <div class="testimonial-footer">
+                        <div class="institution-badge">
+                            <i data-lucide="award"></i>
+                            <div>
+                                <strong>Escola Técnica Estadual</strong>
+                                <span>Programa Juventude Consciente</span>
+                            </div>
+                        </div>
+                        <div class="author-meta">
+                            <strong>Mariana S., 19</strong>
+                            <span>Participante da Campanha 2026</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ATALHO DE APOIO: destino corrigido para Buscar Apoio -->
+        <section class="support-shortcuts" id="buscar" aria-labelledby="support-title">
+          <div class="container support-inner">
+            <div>
+              <span class="handwritten-note">Acolhimento e orientação</span>
+              <h2 id="support-title">Precisa encontrar apoio?</h2>
+              <p>Veja caminhos gratuitos e confiáveis para orientação e serviços próximos.</p>
+            </div>
+            <div class="support-actions">
+              <a class="btn btn-primary" href="#servicos">Explorar serviços <i data-lucide="arrow-right"></i></a>
+              <a class="btn btn-dark" href="#agendar">Organizar uma ação</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- SEÇÃO 4: CATÁLOGO DE SERVIÇOS E PREVENÇÃO (Bloco Laranja Coral #FF7034 com Abas Interativas) -->
+        <section class="services-section" id="servicos">
+            <div class="container">
+                <div class="coral-showcase-box gs-reveal">
+                    <span class="handwritten-note text-dark">Serviços e frentes de atuação</span>
+                    
+                    <div class="services-grid">
+                        <!-- Coluna Esquerda: Seletor de Públicos / Serviços -->
+                        <div class="services-tabs">
+                            <div class="service-tab active" data-tab="saude-mental">
+                                <div class="tab-header">
+                                    <h3>Acolhimento Psicológico</h3>
+                                    <span class="tab-toggle"><i data-lucide="minus"></i></span>
+                                </div>
+                                <div class="tab-content">
+                                    <p>
+                                        Plantão de escuta qualificada, rodas de conversa comunitárias e encaminhamento rápido para CAPS e clínicas-escola parceiras. Tudo sigiloso e acessível.
+                                    </p>
+                                    <a href="#agendar" class="tab-link">Ver unidades disponíveis →</a>
+                                </div>
+                            </div>
+
+                            <div class="service-tab" data-tab="vacinacao">
+                                <div class="tab-header">
+                                    <h3>Imunização & Check-up</h3>
+                                    <span class="tab-toggle"><i data-lucide="plus"></i></span>
+                                </div>
+                                <div class="tab-content">
+                                    <p>
+                                        Calendário vacinal atualizado, mutirões itinerantes de aferição de pressão, glicemia e testagem rápida gratuita em praças e terminais.
+                                    </p>
+                                    <a href="#agendar" class="tab-link">Consultar calendário →</a>
+                                </div>
+                            </div>
+
+                            <div class="service-tab" data-tab="escolas">
+                                <div class="tab-header">
+                                    <h3>Educação nas Escolas</h3>
+                                    <span class="tab-toggle"><i data-lucide="plus"></i></span>
+                                </div>
+                                <div class="tab-content">
+                                    <p>
+                                        Kits pedagógicos interativos sobre saúde digital, prevenção ao bullying, educação nutricional e primeiros socorros para alunos e professores.
+                                    </p>
+                                    <a href="#agendar" class="tab-link">Baixar kits educativos →</a>
+                                </div>
+                            </div>
+
+                            <div class="service-tab" data-tab="emergencia">
+                                <div class="tab-header">
+                                    <h3>Canais de Emergência 24h</h3>
+                                    <span class="tab-toggle"><i data-lucide="plus"></i></span>
+                                </div>
+                                <div class="tab-content">
+                                    <p>
+                                        Acesso direto ao CVV (188), Disque Saúde (136), SAMU (192) e Central de Atendimento à Mulher (180) com orientação passo a passo.
+                                    </p>
+                                    <a href="#agendar" class="tab-link">Acessar telefones úteis →</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Coluna Direita: Painel Interativo de Prevenção (Dashboard UI fiel à referência) -->
+                        <div class="dashboard-preview">
+                            <div class="dashboard-window">
+                                <div class="dash-topbar">
+                                    <span class="brand-mini"><i data-lucide="heart-handshake"></i> cuidar+</span>
+                                    <div class="dash-nav-pills">
+                                        <span class="pill active">Painel</span>
+                                        <span class="pill">Guias</span>
+                                        <span class="pill">Unidades</span>
+                                    </div>
+                                </div>
+
+                                <div class="dash-body">
+                                    <h4 id="dash-greeting">Bom dia! Seu mapa de prevenção</h4>
+                                    <div class="dash-cards-row">
+                                        <!-- Gráfico Donut CSS/SVG -->
+                                        <div class="dash-card">
+                                            <span class="dash-card-label">Índice de Cobertura Local</span>
+                                            <div class="donut-chart-wrapper">
+                                                <svg viewBox="0 0 100 100" class="donut-svg">
+                                                    <circle cx="50" cy="50" r="38" stroke="#F0ECE6" stroke-width="12" fill="none"/>
+                                                    <circle cx="50" cy="50" r="38" stroke="#A6E26B" stroke-width="12" stroke-dasharray="160 240" stroke-linecap="round" fill="none" transform="rotate(-90 50 50)"/>
+                                                    <circle cx="50" cy="50" r="38" stroke="#FF7034" stroke-width="12" stroke-dasharray="70 240" stroke-dashoffset="-165" stroke-linecap="round" fill="none" transform="rotate(-90 50 50)"/>
+                                                </svg>
+                                                <div class="donut-center">
+                                                    <strong id="dash-metric-num">142</strong>
+                                                    <span>postos ativos</span>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- Próxima Ação Comunitária -->
+                                        <div class="dash-card dash-card-highlight">
+                                            <span class="dash-tag">Próximo Mutirão</span>
+                                            <strong id="dash-event-title">Saúde na Praça Central</strong>
+                                            <p id="dash-event-desc">Sábado, 09h às 16h • Vacinação, aferição e orientação gratuita.</p>
+                                            <span class="dash-status"><i data-lucide="check-circle-2"></i> Aberto ao público</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 5: METODOLOGIA & MATERIAIS EDUCATIVOS (Bloco Amarelo Solar #FFD23F) -->
+        <section class="methodology-section" id="prevencao">
+            <div class="container methodology-grid">
+                <div class="methodology-text gs-reveal" id="agendar">
+                    <span class="handwritten-note">Informação que transforma</span>
+                    <h2 class="section-title">
+                        Conteúdo criado por especialistas que falam a sua língua.
+                    </h2>
+                    <p class="body-paragraph">
+                        Combatemos a desinformação com guias visuais, podcasts curtos e oficinas práticas. Cada campanha é desenvolvida junto a médicos, psicólogos, educadores e lideranças comunitárias para gerar impacto real no cotidiano.
+                    </p>
+                    <div class="methodology-actions">
+                        <a href="#footer" class="btn btn-dark">Baixar Cartilha 2026 (PDF)</a>
+                    </div>
+                </div>
+
+                <!-- Card Amarelo com Retrato e Balões de Fala Flutuantes (Idêntico à penúltima seção da imagem) -->
+                <div class="methodology-visual gs-reveal-right">
+                    <div class="yellow-sticker-box">
+                        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=700&q=80" alt="Jovem sorrindo cercada por tópicos educativos" loading="lazy">
+                        
+                        <span class="sticker-pill sticker-1 gs-float">Prevenção sem tabu!</span>
+                        <span class="sticker-pill sticker-2 gs-float">Onde buscar ajuda?</span>
+                        <span class="sticker-pill sticker-3 gs-float">Saúde mental importa</span>
+                        <span class="sticker-pill sticker-4 gs-float">100% gratuito</span>
+                        <span class="sticker-pill sticker-5 gs-float">Informação segura</span>
+
+                        <span class="yellow-brand-mark">cuidar+</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER ESCURO COM CORTE DIAGONAL SUPERIOR (#161616) -->
+    <footer class="site-footer" id="footer">
+        <div class="footer-diagonal-top"></div>
+        <div class="container footer-inner">
+            <div class="footer-top-row">
+                <a href="#" class="brand brand-light">
+                    <span class="brand-badge">
+                        <i data-lucide="heart-handshake"></i>
+                    </span>
+                    <span class="brand-name">cuidar<span class="accent-dot">+</span></span>
+                </a>
+
+                <h2 class="footer-headline">
+                    <span class="handwritten-footer">Reinventando</span> a educação em saúde para uma nova geração
+                </h2>
+            </div>
+
+            <div class="footer-links-grid">
+                <div class="footer-col">
+                    <h4>Campanhas</h4>
+                    <ul>
+                        <li><a href="#campanhas">Saúde Mental & Bem-estar</a></li>
+                        <li><a href="#campanhas">Calendário de Vacinação</a></li>
+                        <li><a href="#campanhas">Prevenção nas Escolas</a></li>
+                        <li><a href="#campanhas">Saúde da Mulher e do Homem</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Institucional</h4>
+                    <ul>
+                        <li><a href="#impacto">Relatório de Transparência</a></li>
+                        <li><a href="#servicos">Seja um Voluntário</a></li>
+                        <li><a href="#servicos">Parcerias com Municípios</a></li>
+                        <li><a href="#prevencao">Biblioteca de Cartilhas</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Canais Oficiais</h4>
+                    <ul class="section-list">
+                        <li><a href="#"><i data-lucide="instagram"></i> Instagram</a></li>
+                        <li><a href="#"><i data-lucide="youtube"></i> YouTube Educativo</a></li>
+                        <li><a href="#"><i data-lucide="phone-call"></i> Disque Saúde 136</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom-bar">
+                <div class="trust-box">
+                    <span class="handwritten-note text-muted">Compromisso com você</span>
+                    <div class="trust-badges">
+                        <div class="shield-badge">
+                            <i data-lucide="shield-check"></i>
+                        </div>
+                        <ul class="trust-list">
+                            <li><i data-lucide="check"></i> Conteúdo revisado por especialistas</li>
+                            <li><i data-lucide="check"></i> Acesso gratuito e universal</li>
+                            <li><i data-lucide="check"></i> Sigilo e proteção de dados (LGPD)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="emergency-notice">
+                    <p>
+                        <strong>Atenção:</strong> Esta plataforma tem caráter educativo e informativo. Em caso de urgência médica, ligue <strong>192 (SAMU)</strong>. Para apoio emocional gratuito e sigiloso 24h, ligue <strong>188 (CVV)</strong>.
+                    </p>
+                    <div class="contact-links">
+                        <a href="mailto:contato@cuidarmais.org.br">contato@cuidarmais.org.br</a>
+                        <span>•</span>
+                        <a href="#">Política de Privacidade</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-copyright">
+                <span>© 2026 Cuidar+ Iniciativa Educativa. Todos os direitos reservados.</span>
+                <span>Feito com acessibilidade e empatia.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GSAP + ScrollTrigger (CDN oficial) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+
+    <!-- Controle dos Cards de Serviço e Menu Mobile -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const heroContent = document.querySelector('.hero-content');
+            if (heroContent) {
+                heroContent.style.opacity = '1';
+                heroContent.style.visibility = 'visible';
+            }
+
+            const serviceTabs = document.querySelectorAll('.service-tab');
+            
+            serviceTabs.forEach(tab => {
+                const cleanTab = tab.cloneNode(true);
+                tab.parentNode.replaceChild(cleanTab, tab);
+
+                cleanTab.addEventListener('click', (e) => {
+                    if (e.target.closest('a')) return;
+
+                    const isAlreadyActive = cleanTab.classList.contains('active');
+                    const allTabs = document.querySelectorAll('.service-tab');
+
+                    allTabs.forEach(item => {
+                        item.classList.remove('active');
+                        const toggleSpan = item.querySelector('.tab-toggle');
+                        if (toggleSpan) {
+                            toggleSpan.innerHTML = '<i data-lucide="plus"></i>';
+                        }
+                    });
+
+                    if (!isAlreadyActive) {
+                        cleanTab.classList.add('active');
+                        const toggleSpan = cleanTab.querySelector('.tab-toggle');
+                        if (toggleSpan) {
+                            toggleSpan.innerHTML = '<i data-lucide="minus"></i>';
+                        }
+                    }
+
+                    if (typeof lucide !== 'undefined') {
+                        lucide.createIcons();
+                    }
+                });
+            });
+
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>
